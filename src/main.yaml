@@ -1,0 +1,18 @@
+$schema: Slideshow
+
+
+Slideshow:
+  title: 用印指南
+
+
+  contents:
+    - Text: |
+        #欢迎来到
+        #语法更新手册📖
+    
+
+    - 调用: 01准备
+   
+    
+  
+   

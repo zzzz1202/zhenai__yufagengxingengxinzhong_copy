@@ -1,0 +1,31 @@
+$schema: Dialog
+
+对话:
+  标题: 结束页面
+
+  人物列表:
+    - 姓名: 小样
+      地址: https://git.forchange.cn/uploads/-/system/user/avatar/69/avatar.png?width=90
+
+  内容:
+    - 发言:
+        谁: 小样
+        说:
+          - 如果这是最后一节课，完结后不想回到目录
+          - 那就直接在这里使用「完课」标记课程结束「结束」标签就会定格在当前对话啦
+          - 马上课程接近尾声
+          - 撒个花
+    - 撒花:
+    - 发言:
+        谁: 小样
+        说:
+          - 本期更新介绍到这里就结束啦
+          - |
+            ### 相关文档
+            * [📚️课灵小馆说明手册](https://forchangesz.feishu.cn/docs/doccnnGo1yEoJn8dSb1eWn5d8gf#axidtt)
+            * [📄课件地址](https://git.cleword.cn/xiaoya/banbentexing-2021-09-26)
+    - 调用: 02目录
+
+          
+
+      

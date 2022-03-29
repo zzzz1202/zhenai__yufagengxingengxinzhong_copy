@@ -1,0 +1,27 @@
+$schema: Dialog
+
+Dialog:
+  title: '前言'
+
+  人物列表:
+    - 姓名: 课小灵
+      地址: https://static.cleword.cn/uploads/488d04a9/U7XG0nrjLwzqTqoFW8oor.webp.png
+
+ 
+  contents:
+
+  - Utterance:
+      name: 课小灵
+      messages:
+      - hello~我是你的风变课灵平台学习小助手--课小灵。
+      - 一节AI课的学习体验离不开yaml语法的支持，怎样运用不同的语法组合出不同效果的课程，前面的培训我们已经讲过了。
+      - 但是语法不是一成不变的，我们的技术研发们会不断优化、创造新的语法形式，以满足课程设计的不同需求。
+      - 所以这里给大家提供一个更新目录，大家根据自己的需求去查找使用即可~
+  
+  - Quotation:
+      text: 🐾：直接选择目录中的不同标题即可跳转到对应内容。
+
+
+  
+  - (call): 02目录
+      
